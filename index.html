@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Rameez</title>
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Custom theme -->
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+      /* My own monochrome palette: black, white and greys */
+      --color-ink: #111111;
+      --color-charcoal: #1c1c1c;
+      --color-sand: #f3f3f3;
+      --color-stone: #e4e4e4;
+      --color-ash: #5f5f5f;
+    }
+  </style>
+</head>
+<body class="bg-sand font-sans text-ink antialiased">
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="border-b-2 border-ink">
+    <nav class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-4 px-8 py-4 md:grid-cols-[1fr_auto_1fr]">
+      <a href="index.html" class="text-sm font-extrabold tracking-tight transition-colors duration-300 hover:text-ash">RAMEEZ_PORTFOLIO_V1</a>
+
+      <ul class="flex gap-8 text-[11px] font-medium tracking-wider">
+        <li><a href="index.html" class="border-b-2 border-ink pb-1 text-ink">HOME</a></li>
+        <li><a href="projects.html" class="border-b-2 border-transparent pb-1 text-ash transition-colors duration-300 hover:border-ink hover:text-ink">PROJECTS</a></li>
+        <li><a href="contact.html" class="border-b-2 border-transparent pb-1 text-ash transition-colors duration-300 hover:border-ink hover:text-ink">CONTACT</a></li>
+      </ul>
+
+      <div class="flex items-center gap-6 md:justify-end">
+        <button type="button" aria-label="Search" class="transition-colors duration-300 hover:text-ash">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="10" cy="10" r="7"/><path d="m21 21-6-6"/></svg>
+        </button>
+        <a href="#" class="border-2 border-ink bg-ink px-5 py-1.5 text-[10px] font-bold tracking-[0.2em] text-white transition-colors duration-300 hover:bg-white hover:text-ink">VIEW_CV</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HERO (asymmetric grid) ===== -->
+    <section class="mx-auto grid max-w-7xl grid-cols-1 items-end gap-10 px-8 pb-16 pt-20 lg:grid-cols-12">
+      <div class="lg:col-span-7">
+        <p class="mb-6 text-[11px] tracking-[0.4em] text-ash">SOFTWARE TESTER PORTFOLIO 2026</p>
+        <h1 class="text-4xl font-black uppercase leading-[0.9] tracking-tighter sm:text-6xl xl:text-[5.5rem]">
+          <span class="block">Breaking Code</span>
+          <span class="block">So Users</span>
+          <span class="block">Never Do.</span>
+        </h1>
+      </div>
+
+      <div class="flex flex-col gap-6 lg:col-span-4 lg:col-start-9">
+        <p class="max-w-xs border-l-2 border-ink pl-4 text-sm leading-relaxed text-ash">
+          I'm Rameez, a trainee software tester currently interning at HOO. I find bugs before users do, write clear test cases and build clean, responsive websites.
+        </p>
+        <div class="grid grid-cols-2 gap-3">
+          <a href="projects.html" class="border-2 border-ink bg-ink px-4 py-4 text-center text-[10px] font-bold tracking-[0.2em] text-white transition-colors duration-300 hover:bg-white hover:text-ink">VIEW<br>PROJECTS</a>
+          <a href="contact.html" class="border-2 border-b-4 border-stone bg-stone px-4 py-4 text-center text-[10px] font-bold tracking-[0.2em] transition-colors duration-300 hover:border-ink hover:bg-white">HIRE<br>ME</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATISTICS (4-column) ===== -->
+    <section class="border-y-2 border-stone">
+      <div class="mx-auto grid max-w-7xl grid-cols-2 divide-ink/20 px-8 py-8 md:grid-cols-4 md:divide-x">
+        <div class="flex flex-col gap-2 py-2 md:pr-8">
+          <p class="text-[11px] tracking-wider text-ash">TEST CASES WRITTEN</p>
+          <p class="text-3xl font-black italic tracking-tight">300+</p>
+        </div>
+        <div class="flex flex-col gap-2 py-2 md:px-8">
+          <p class="text-[11px] tracking-wider text-ash">BUGS REPORTED</p>
+          <p class="text-3xl font-black italic tracking-tight">150+</p>
+        </div>
+        <div class="flex flex-col gap-2 py-2 md:px-8">
+          <p class="text-[11px] tracking-wider text-ash">PROJECTS BUILT</p>
+          <p class="text-3xl font-black italic tracking-tight">15+</p>
+        </div>
+        <div class="flex flex-col gap-2 py-2 md:pl-8">
+          <p class="text-[11px] tracking-wider text-ash">TOOLS LEARNED</p>
+          <p class="text-3xl font-black italic tracking-tight">08</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURE GRID ===== -->
+    <section class="mx-auto grid max-w-7xl grid-cols-1 gap-5 px-8 py-6 lg:grid-cols-2">
+
+      <!-- Featured: image and text share one grid cell (no absolute positioning) -->
+      <a href="projects.html" class="group grid min-h-[560px] grid-cols-1 grid-rows-[minmax(0,1fr)] overflow-hidden bg-white text-white">
+        <img src="images/App.png" alt="HOO app screen showing the For You page"
+             class="col-start-1 row-start-1 mt-8 h-[340px] w-auto justify-self-center self-start grayscale transition duration-700 group-hover:scale-105 group-hover:grayscale-0">
+        <div class="z-10 col-start-1 row-start-1 flex flex-col gap-3 self-end bg-linear-to-t from-black via-black/85 to-transparent p-8 pt-24">
+          <p class="text-xs tracking-[0.25em] text-stone">CURRENT ROLE / INTERNSHIP</p>
+          <h2 class="text-3xl font-black uppercase tracking-tighter">Software Testing at HOO</h2>
+          <p class="max-w-xs text-xs leading-relaxed text-white/80">Testing new features on web and mobile, writing test cases and reporting bugs to the development team before each release.</p>
+          <span class="mt-3 flex items-center gap-2 text-[10px] font-bold tracking-[0.2em]">
+            VIEW PROJECT <span class="transition-transform duration-300 group-hover:translate-x-2">→</span>
+          </span>
+        </div>
+      </a>
+
+      <div class="flex flex-col gap-5">
+        <!-- Process -->
+        <article class="flex flex-col gap-4 border-b-2 border-ink/30 bg-stone p-8 transition-colors duration-300 hover:border-ink">
+          <p class="text-[11px] tracking-[0.3em] text-ash">MY TESTING PROCESS</p>
+          <h2 class="max-w-sm text-xl font-black uppercase leading-tight tracking-tighter">Plan, Test, Report &amp; Re-Test</h2>
+          <p class="max-w-md text-xs leading-relaxed text-ash">Every feature gets a test plan and step-by-step test cases. Bugs are logged with clear steps to reproduce, then re-tested once fixed to make sure nothing else broke.</p>
+          <div class="mt-8 grid grid-cols-3 gap-3 border-t border-ink/15 pt-6 text-[11px] tracking-wider">
+            <div class="flex flex-col gap-2"><span>MANUAL TESTING</span><span class="h-1 bg-ink/80"></span></div>
+            <div class="flex flex-col gap-2"><span>HTML &amp; CSS</span><span class="h-1 bg-ink/80"></span></div>
+            <div class="flex flex-col gap-2"><span>AUTOMATION</span><span class="h-1 bg-ink/15"></span></div>
+          </div>
+        </article>
+
+        <div class="grid flex-1 grid-cols-1 gap-5 sm:grid-cols-2">
+          <!-- Learning log -->
+          <a href="projects.html" class="group flex min-h-[260px] flex-col justify-between border-r-2 border-ink/30 bg-stone/50 pl-5 pt-6 transition-colors duration-300 hover:border-ink">
+            <div class="flex flex-col gap-3">
+              <p class="text-[11px] tracking-[0.25em] text-ash">LEARNING LOG</p>
+              <h3 class="text-sm font-bold uppercase transition-colors duration-300 group-hover:text-ash">Coding Practice</h3>
+            </div>
+            <div class="h-28 w-1/2 self-end overflow-hidden">
+              <img src="images/Programming.png" alt="Illustration of a robot writing code"
+                   class="h-full w-full object-cover grayscale brightness-75 transition-transform duration-500 group-hover:scale-110">
+            </div>
+          </a>
+
+          <!-- Call to action -->
+          <div class="flex min-h-[260px] flex-col justify-center gap-4 bg-ink p-6 text-white">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+            <h3 class="text-sm font-black uppercase leading-snug tracking-[0.15em]">Need a<br>Tester on<br>Your Team?</h3>
+            <a href="contact.html" class="w-fit border border-white px-3 py-1.5 text-[9px] font-bold tracking-[0.15em] transition-colors duration-300 hover:bg-white hover:text-ink">GET IN TOUCH</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CURRENT PROJECTS LIST ===== -->
+    <section class="mt-10 bg-white">
+      <div class="mx-auto max-w-7xl px-8 py-16">
+        <div class="flex items-end justify-between border-b-2 border-ink pb-4">
+          <div>
+            <p class="text-[11px] tracking-[0.3em] text-ash">IN PROGRESS</p>
+            <h2 class="text-3xl font-black uppercase tracking-tighter">Current Projects</h2>
+          </div>
+          <div class="text-right">
+            <p class="text-[10px] tracking-[0.3em] text-ash">SORTED BY</p>
+            <a href="#" class="text-[10px] font-bold tracking-wider underline underline-offset-4 transition-colors duration-300 hover:text-ash">LATEST</a>
+          </div>
+        </div>
+
+        <ul class="mt-6">
+          <li>
+            <a href="projects.html" class="group grid grid-cols-12 items-center gap-y-2 border-b border-ink/15 py-7 transition-colors duration-300 hover:bg-sand">
+              <span class="col-span-2 pl-4 text-xs md:col-span-1">001</span>
+              <span class="col-span-10 font-black uppercase tracking-tighter transition-transform duration-300 group-hover:translate-x-2 md:col-span-4">HOO Software Testing</span>
+              <span class="col-span-5 col-start-3 text-xs text-ash md:col-span-2 md:col-start-auto">INTERNSHIP</span>
+              <span class="col-span-5 flex gap-2 md:col-span-5">
+                <span class="bg-stone px-2 py-1 text-[8px] font-bold tracking-wider">QA</span>
+                <span class="bg-stone px-2 py-1 text-[8px] font-bold tracking-wider">MANUAL TESTING</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="projects.html" class="group grid grid-cols-12 items-center gap-y-2 border-b border-ink/15 py-7 transition-colors duration-300 hover:bg-sand">
+              <span class="col-span-2 pl-4 text-xs md:col-span-1">002</span>
+              <span class="col-span-10 font-black uppercase tracking-tighter transition-transform duration-300 group-hover:translate-x-2 md:col-span-4">Tailwind Portfolio Website</span>
+              <span class="col-span-5 col-start-3 text-xs text-ash md:col-span-2 md:col-start-auto">ITOL COURSE</span>
+              <span class="col-span-5 flex gap-2 md:col-span-5">
+                <span class="bg-stone px-2 py-1 text-[8px] font-bold tracking-wider">HTML</span>
+                <span class="bg-stone px-2 py-1 text-[8px] font-bold tracking-wider">TAILWIND CSS</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="projects.html" class="group grid grid-cols-12 items-center gap-y-2 py-7 transition-colors duration-300 hover:bg-sand">
+              <span class="col-span-2 pl-4 text-xs md:col-span-1">003</span>
+              <span class="col-span-10 font-black uppercase tracking-tighter transition-transform duration-300 group-hover:translate-x-2 md:col-span-4">Test Automation Basics</span>
+              <span class="col-span-5 col-start-3 text-xs text-ash md:col-span-2 md:col-start-auto">SELF-STUDY</span>
+              <span class="col-span-5 flex gap-2 md:col-span-5">
+                <span class="bg-stone px-2 py-1 text-[8px] font-bold tracking-wider">AUTOMATION</span>
+                <span class="bg-stone px-2 py-1 text-[8px] font-bold tracking-wider">LEARNING</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="bg-ink px-8 py-24 text-center text-stone">
+      <h2 class="mx-auto max-w-3xl text-3xl font-black uppercase leading-tight tracking-tighter md:text-5xl">Follow my journey from tester to developer.</h2>
+      <form class="mx-auto mt-10 flex max-w-md items-center border-b border-white" onsubmit="return false;">
+        <label for="newsletter-email" class="sr-only">Your email</label>
+        <input id="newsletter-email" type="email" placeholder="YOUR EMAIL"
+               class="flex-1 bg-transparent py-3 text-xs tracking-widest text-white outline-none placeholder:text-white/30">
+        <button type="submit" aria-label="Subscribe" class="text-white transition duration-300 hover:translate-x-1 hover:text-white/60">→</button>
+      </form>
+      <ul class="mt-10 flex justify-center gap-10 text-xs font-medium tracking-[0.3em]">
+        <li><a href="https://github.com/Rameez678" target="_blank" rel="noopener" class="transition-colors duration-300 hover:text-white/50">GITHUB</a></li>
+        <li><a href="#" class="transition-colors duration-300 hover:text-white/50">LINKEDIN</a></li>
+        <li><a href="#" class="transition-colors duration-300 hover:text-white/50">BLOG</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-stone">
+    <div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-8 py-5 md:flex-row md:items-center">
+      <p class="text-[9px] font-bold tracking-wider">© 2026 RAMEEZ. ALL RIGHTS RESERVED.</p>
+      <ul class="flex gap-8 text-[9px] tracking-widest text-ash">
+        <li><a href="https://github.com/Rameez678" target="_blank" rel="noopener" class="transition-colors duration-300 hover:text-ink">GITHUB</a></li>
+        <li><a href="#" class="transition-colors duration-300 hover:text-ink">LINKEDIN</a></li>
+        <li><a href="#" class="transition-colors duration-300 hover:text-ink">CV</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>

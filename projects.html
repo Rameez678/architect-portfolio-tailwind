@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Rameez</title>
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Custom theme -->
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+      /* My own monochrome palette: black, white and greys */
+      --color-ink: #111111;
+      --color-charcoal: #1c1c1c;
+      --color-sand: #f3f3f3;
+      --color-stone: #e4e4e4;
+      --color-ash: #5f5f5f;
+    }
+
+  </style>
+</head>
+<body class="bg-sand font-sans text-ink antialiased">
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="border-b-2 border-ink">
+    <nav class="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-8 py-4 md:flex-row md:items-center">
+      <a href="index.html" class="text-sm font-extrabold tracking-tight transition-colors duration-300 hover:text-ash">RAMEEZ_PORTFOLIO_V1</a>
+      <div class="flex items-center gap-8">
+        <ul class="flex gap-8 text-xs font-medium">
+          <li><a href="index.html" class="border-b-2 border-transparent pb-1 text-ash transition-colors duration-300 hover:border-ink hover:text-ink">HOME</a></li>
+          <li><a href="projects.html" class="border-b-2 border-ink pb-1 font-bold text-ink">PROJECTS</a></li>
+          <li><a href="contact.html" class="border-b-2 border-transparent pb-1 text-ash transition-colors duration-300 hover:border-ink hover:text-ink">CONTACT</a></li>
+        </ul>
+        <a href="#" class="border-2 border-ink bg-ink px-5 py-1.5 text-[10px] font-bold tracking-[0.2em] text-white transition-colors duration-300 hover:bg-white hover:text-ink">VIEW_CV</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-8">
+    <!-- ===== PAGE HEADER ===== -->
+    <section class="mt-10 flex flex-col gap-3 border-l-4 border-ink pl-6">
+      <h1 class="text-4xl font-black tracking-tighter md:text-5xl">MY_PROJECTS</h1>
+      <p class="max-w-xl text-xs leading-relaxed tracking-wider text-ash">
+        A COLLECTION OF MY INTERNSHIP WORK, COURSE PROJECTS AND PERSONAL PRACTICE, FOCUSING ON SOFTWARE TESTING, QUALITY ASSURANCE AND FRONT-END DEVELOPMENT. 2025 — 2026.
+      </p>
+    </section>
+
+    <!-- ===== PROJECT CARDS ===== -->
+    <section class="mt-16 grid grid-cols-1 border-l border-t border-ink/15 md:grid-cols-2 lg:grid-cols-3">
+
+      <!-- Card 01: HOO internship -->
+      <article class="group flex cursor-pointer flex-col gap-4 border-b border-r border-ink/15 p-6 transition-colors duration-300 hover:bg-charcoal hover:text-white">
+        <div class="aspect-[16/9] overflow-hidden border border-ink/10 bg-white">
+          <img src="images/App.png" alt="HOO app screen showing the For You page"
+               class="h-full w-full object-contain py-2 grayscale transition duration-500 group-hover:scale-105 group-hover:grayscale-0">
+        </div>
+        <div class="flex items-start justify-between gap-4">
+          <h2 class="font-bold">SOFTWARE TESTING INTERN @ HOO</h2>
+          <span class="border border-ink/20 px-2 py-0.5 text-[9px] tracking-wider text-ash transition-colors duration-300 group-hover:border-white/40 group-hover:text-white/70">ID_001</span>
+        </div>
+        <p class="text-xs leading-relaxed text-ash transition-colors duration-300 group-hover:text-white/70">Testing new features on web and mobile before release. I write test cases, log bugs with clear steps to reproduce, and re-test fixes with the developers.</p>
+        <p class="flex gap-3 text-[8px] font-bold tracking-wider text-ash transition-colors duration-300 group-hover:text-white/70"><span>#QA</span><span>#INTERNSHIP</span></p>
+      </article>
+
+      <!-- Card 02: this website -->
+      <article class="group flex cursor-pointer flex-col gap-4 border-b border-r border-ink/15 p-6 transition-colors duration-300 hover:bg-charcoal hover:text-white">
+        <div class="aspect-[16/9] overflow-hidden border border-ink/10">
+          <img src="screenshots/home.png" alt="Screenshot of this portfolio's home page"
+               class="h-full w-full object-cover object-top grayscale transition duration-500 group-hover:scale-105 group-hover:grayscale-0">
+        </div>
+        <div class="flex items-start justify-between gap-4">
+          <h2 class="font-bold">TAILWIND PORTFOLIO WEBSITE</h2>
+          <span class="border border-ink/20 px-2 py-0.5 text-[9px] tracking-wider text-ash transition-colors duration-300 group-hover:border-white/40 group-hover:text-white/70">ID_002</span>
+        </div>
+        <p class="text-xs leading-relaxed text-ash transition-colors duration-300 group-hover:text-white/70">This website. A three-page portfolio built from wireframes for my ITOL course, using Tailwind CSS, Flexbox and CSS Grid. Hover over this card to see the effect.</p>
+        <p class="flex gap-3 text-[8px] font-bold tracking-wider text-ash transition-colors duration-300 group-hover:text-white/70"><span>#TAILWIND</span><span>#RESPONSIVE</span></p>
+      </article>
+
+      <!-- Card 03: GitHub -->
+      <a href="https://github.com/Rameez678" target="_blank" rel="noopener" class="group flex cursor-pointer flex-col gap-4 border-b border-r border-ink/15 p-6 transition-colors duration-300 hover:bg-charcoal hover:text-white">
+        <div class="aspect-[16/9] overflow-hidden border border-ink/10 bg-white">
+          <img src="images/Github.png" alt="GitHub logo"
+               class="h-full w-full object-contain p-4 grayscale transition duration-500 group-hover:scale-105">
+        </div>
+        <div class="flex items-start justify-between gap-4">
+          <h2 class="font-bold">GITHUB &amp; VERSION CONTROL</h2>
+          <span class="border border-ink/20 px-2 py-0.5 text-[9px] tracking-wider text-ash transition-colors duration-300 group-hover:border-white/40 group-hover:text-white/70">ID_003</span>
+        </div>
+        <p class="text-xs leading-relaxed text-ash transition-colors duration-300 group-hover:text-white/70">All my code is stored on GitHub. I use commits, branches and README files to track changes and document each project.</p>
+        <p class="flex gap-3 text-[8px] font-bold tracking-wider text-ash transition-colors duration-300 group-hover:text-white/70"><span>#GIT</span><span>#GITHUB</span></p>
+      </a>
+
+      <!-- Card 04: coding practice -->
+      <article class="group flex cursor-pointer flex-col gap-4 border-b border-r border-ink/15 p-6 transition-colors duration-300 hover:bg-charcoal hover:text-white">
+        <div class="aspect-[16/9] overflow-hidden border border-ink/10">
+          <img src="images/Programming.png" alt="Illustration of a robot writing code"
+               class="h-full w-full object-cover grayscale transition duration-500 group-hover:scale-105 group-hover:grayscale-0">
+        </div>
+        <div class="flex items-start justify-between gap-4">
+          <h2 class="font-bold">CODING PRACTICE</h2>
+          <span class="border border-ink/20 px-2 py-0.5 text-[9px] tracking-wider text-ash transition-colors duration-300 group-hover:border-white/40 group-hover:text-white/70">ID_004</span>
+        </div>
+        <p class="text-xs leading-relaxed text-ash transition-colors duration-300 group-hover:text-white/70">Regular exercises in HTML, CSS and JavaScript to build my development skills alongside testing, so I understand the code I am testing.</p>
+        <p class="flex gap-3 text-[8px] font-bold tracking-wider text-ash transition-colors duration-300 group-hover:text-white/70"><span>#JAVASCRIPT</span><span>#PRACTICE</span></p>
+      </article>
+
+      <!-- Card 05: test documentation (image to come) -->
+      <article class="group flex cursor-pointer flex-col gap-4 border-b border-r border-ink/15 p-6 transition-colors duration-300 hover:bg-charcoal hover:text-white">
+        <div class="aspect-[16/9] overflow-hidden border border-ink/10">
+          <img src="images/Jira.png" alt="Jira bug tracking workflow illustration"
+               class="h-full w-full object-cover grayscale transition duration-500 group-hover:scale-105 group-hover:grayscale-0">
+        </div>
+        <div class="flex items-start justify-between gap-4">
+          <h2 class="font-bold">TEST CASES &amp; BUG REPORTS</h2>
+          <span class="border border-ink/20 px-2 py-0.5 text-[9px] tracking-wider text-ash transition-colors duration-300 group-hover:border-white/40 group-hover:text-white/70">ID_005</span>
+        </div>
+        <p class="text-xs leading-relaxed text-ash transition-colors duration-300 group-hover:text-white/70">Writing clear test cases and logging bugs in Jira, with steps to reproduce so anyone on the team can follow them and get the same result.</p>
+        <p class="flex gap-3 text-[8px] font-bold tracking-wider text-ash transition-colors duration-300 group-hover:text-white/70"><span>#JIRA</span><span>#BUG_TRACKING</span></p>
+      </article>
+
+      <!-- Card 06: test automation (image to come) -->
+      <article class="group flex cursor-pointer flex-col gap-4 border-b border-r border-ink/15 p-6 transition-colors duration-300 hover:bg-charcoal hover:text-white">
+        <div class="aspect-[16/9] overflow-hidden border border-ink/10">
+          <img src="images/test-automation.png" alt="UI automation testing on a mobile app"
+               class="h-full w-full object-cover grayscale transition duration-500 group-hover:scale-105 group-hover:grayscale-0">
+        </div>
+        <div class="flex items-start justify-between gap-4">
+          <h2 class="font-bold">TEST AUTOMATION BASICS</h2>
+          <span class="border border-ink/20 px-2 py-0.5 text-[9px] tracking-wider text-ash transition-colors duration-300 group-hover:border-white/40 group-hover:text-white/70">ID_006</span>
+        </div>
+        <p class="text-xs leading-relaxed text-ash transition-colors duration-300 group-hover:text-white/70">Learning how to turn repeated manual checks into automated tests, so regressions are caught faster and testing time is spent on new features.</p>
+        <p class="flex gap-3 text-[8px] font-bold tracking-wider text-ash transition-colors duration-300 group-hover:text-white/70"><span>#AUTOMATION</span><span>#LEARNING</span></p>
+      </article>
+    </section>
+
+    <!-- ===== PAGINATION ===== -->
+    <section class="mb-12 mt-16 grid grid-cols-1 items-end gap-8 md:grid-cols-2">
+      <div class="flex justify-between border-t border-ink/30 pt-6 text-[9px] font-bold tracking-wider">
+        <span>END_OF_PROJECTS</span>
+        <span>VIEWING_PAGE_01_OF_01</span>
+      </div>
+      <div class="flex md:justify-end">
+        <a href="https://github.com/Rameez678" target="_blank" rel="noopener" class="border-2 border-ink px-10 py-4 text-sm font-black tracking-tight transition-colors duration-300 hover:bg-ink hover:text-white">VIEW_ON_GITHUB</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="border-t-4 border-ink bg-stone">
+    <div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-8 py-8 md:flex-row md:items-center">
+      <p class="text-[10px] tracking-wider">© 2026 RAMEEZ. ALL RIGHTS RESERVED.</p>
+      <ul class="flex gap-6 text-[10px] tracking-wider text-ash">
+        <li><a href="https://github.com/Rameez678" target="_blank" rel="noopener" class="underline underline-offset-4 transition-colors duration-300 hover:text-ink">GITHUB</a></li>
+        <li><a href="#" class="underline underline-offset-4 transition-colors duration-300 hover:text-ink">LINKEDIN</a></li>
+        <li><a href="#" class="underline underline-offset-4 transition-colors duration-300 hover:text-ink">CV</a></li>
+              </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
